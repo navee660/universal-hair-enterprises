@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universal Hair Enterprises | Raw Human Hair Exporters, Alwar</title>
+<meta name="description" content="Universal Hair Enterprises — wholesale & export supplier of raw human hair from Alwar, Rajasthan. Mixed, straight, curly, long hair, extensions, wigs and bulk hair.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231B140F'/%3E%3Cpath d='M30 20 Q35 50 25 80 M50 18 Q58 50 45 82 M70 20 Q62 50 75 80' stroke='%23B9863F' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Reusable texture symbols (no external images needed) -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="tex-straight" viewBox="0 0 120 60">
+    <path d="M10 5 L10 55 M30 5 L30 55 M50 5 L50 55 M70 5 L70 55 M90 5 L90 55 M110 5 L110 55" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tex-wavy" viewBox="0 0 120 60">
+    <path d="M5 10 Q17 25 5 40 Q-7 55 5 60" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M35 5 Q47 22 35 38 Q23 54 35 60" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M65 8 Q77 24 65 40 Q53 56 65 60" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M95 5 Q107 22 95 38 Q83 54 95 60" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tex-curly" viewBox="0 0 120 60">
+    <path d="M10 55 C10 30 30 30 30 15 C30 0 10 0 10 15" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M45 55 C45 30 65 30 65 15 C65 0 45 0 45 15" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M80 55 C80 30 100 30 100 15 C100 0 80 0 80 15" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tex-bundle" viewBox="0 0 120 60">
+    <path d="M60 2 L14 58 M60 2 L34 58 M60 2 L54 58 M60 2 L74 58 M60 2 L94 58 M60 2 L108 58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="60" cy="2" r="5" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-row">
+    <a href="#home" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 100 100" width="38" height="38"><rect width="100" height="100" rx="20" fill="#1B140F"/><path d="M30 20 Q35 50 25 80 M50 18 Q58 50 45 82 M70 20 Q62 50 75 80" stroke="#B9863F" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Universal Hair</strong>
+        <em>Enterprises</em>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search products">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Open wishlist">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.35-9.5-8.5C.8 8 2 4.5 5.5 4c2-.3 3.6.7 4.5 2.2C10.9 4.7 12.5 3.7 14.5 4 18 4.5 19.2 8 21.5 11.5 19 15.65 12 20 12 20z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="badge" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Open enquiry list">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.4 12.4a2 2 0 002 1.6h8.2a2 2 0 002-1.6L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21" r="1.3" fill="currentColor"/><circle cx="18" cy="21" r="1.3" fill="currentColor"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SEARCH OVERLAY ============ -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input type="text" id="searchInput" placeholder="Search: straight, curly, extensions, bulk hair...">
+    <button id="searchClose" aria-label="Close search">&times;</button>
+  </div>
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+<!-- ============ CART / ENQUIRY DRAWER ============ -->
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h3>Your Enquiry List</h3>
+    <button class="drawer-close" data-close-drawer>&times;</button>
+  </div>
+  <p class="drawer-note">We are a wholesale &amp; export house — add items here, then send your list straight to us on WhatsApp for pricing &amp; MOQ.</p>
+  <div class="drawer-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <button class="btn btn-whatsapp" id="cartWhatsapp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-1.02.08-1.65-.1-.38-.11-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.08-1.44-1.08-2.74 0-1.3.68-1.94.92-2.2.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.59.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.14.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.27-.12.53.16.26.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.16 1.34.26.13.41.11.56-.07.16-.18.66-.77.84-1.03.18-.26.35-.22.59-.13.24.09 1.53.72 1.79.85.26.13.44.2.5.31.07.11.07.65-.15 1.27z"/></svg>
+      Send Enquiry on WhatsApp
+    </button>
+  </div>
+</aside>
+
+<!-- ============ WISHLIST DRAWER ============ -->
+<aside class="drawer" id="wishlistDrawer">
+  <div class="drawer-head">
+    <h3>Saved for Later</h3>
+    <button class="drawer-close" data-close-drawer>&times;</button>
+  </div>
+  <p class="drawer-note">Items you're keeping an eye on. Move them to your enquiry list whenever you're ready.</p>
+  <div class="drawer-items" id="wishlistItems"></div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <p class="eyebrow">Alwar, Rajasthan &middot; Wholesale &amp; Export</p>
+    <h1>Human hair, <span>sorted by hand,</span><br>sold by the bundle.</h1>
+    <p class="hero-sub">Universal Hair Enterprises sources, sorts and exports raw Indian human hair — mixed, straight, curly, long lengths and ready wefts — for salons, wig-makers and distributors worldwide.</p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn btn-primary">Browse Products</a>
+      <a href="https://wa.me/919257292979" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+    </div>
+
+    <div class="swatch-deck" id="swatchDeck" aria-label="Hair texture range">
+      <div class="swatch-chip" data-tex="tex-straight" style="--chip:#2B1B12;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-straight"/></svg>
+        <span>Straight</span>
+      </div>
+      <div class="swatch-chip" data-tex="tex-wavy" style="--chip:#5B3A22;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-wavy"/></svg>
+        <span>Wavy</span>
+      </div>
+      <div class="swatch-chip" data-tex="tex-curly" style="--chip:#8B5A2B;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-curly"/></svg>
+        <span>Curly</span>
+      </div>
+      <div class="swatch-chip" data-tex="tex-bundle" style="--chip:#B9863F;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-bundle"/></svg>
+        <span>Bulk / Bundle</span>
+      </div>
+      <div class="swatch-chip" data-tex="tex-wavy" style="--chip:#7A2E2E;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-wavy"/></svg>
+        <span>Extensions</span>
+      </div>
+      <div class="swatch-chip" data-tex="tex-curly" style="--chip:#3E2A1F;">
+        <svg class="chip-tex" viewBox="0 0 120 60"><use href="#tex-curly"/></svg>
+        <span>Wig-Making</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-visual" aria-hidden="true">
+      <div class="about-frame">
+        <svg viewBox="0 0 200 240"><use href="#tex-bundle" width="200" height="240" x="0" y="0" style="color:#EDE0C8"/></svg>
+      </div>
+      <div class="about-stat">
+        <strong>15+</strong>
+        <span>Years sourcing hair from Rajasthan &amp; nearby regions</span>
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">Who we are</p>
+      <h2>A family business built on one skill — knowing hair.</h2>
+      <p>Universal Hair Enterprises is based on Dhigawara Rajgarh Road, Alwar, at the heart of one of India's oldest hair-collection belts. Every bundle that leaves our unit has been hand-sorted for length, texture and root direction before it is packed for export.</p>
+      <p>We work directly with local collectors, which means fewer middlemen, honest grading, and pricing that stays consistent order after order — whether you're a salon buying a single bundle or a distributor placing a container load.</p>
+      <div class="about-points">
+        <div><strong>Hand-sorted</strong><span>Root-aligned, tangle-free lengths</span></div>
+        <div><strong>No shedding mix</strong><span>Single-donor and mixed-donor options</span></div>
+        <div><strong>Export ready</strong><span>Bulk packing for global shipping</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process">
+  <div class="container">
+    <p class="eyebrow center">How your order moves</p>
+    <h2 class="center">From collection to your counter</h2>
+    <div class="process-steps">
+      <div class="step">
+        <span class="step-no">01</span>
+        <h3>Sourcing &amp; Sorting</h3>
+        <p>Raw hair is collected locally and combed to align every strand root-to-tip before grading.</p>
+      </div>
+      <div class="step">
+        <span class="step-no">02</span>
+        <h3>Grading &amp; Packing</h3>
+        <p>Bundles are separated by length, texture and colour, then weighed and packed for freight.</p>
+      </div>
+      <div class="step">
+        <span class="step-no">03</span>
+        <h3>Dispatch &amp; Export</h3>
+        <p>Domestic and international orders are dispatched with documentation for smooth customs clearance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED STRIP ============ -->
+<section class="featured">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Best sellers</p>
+        <h2>Featured this month</h2>
+      </div>
+    </div>
+    <div class="featured-strip" id="featuredStrip"></div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Full catalogue</p>
+        <h2>Our Products</h2>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="straight">Straight</button>
+        <button class="filter-chip" data-filter="curly">Curly &amp; Wavy</button>
+        <button class="filter-chip" data-filter="bulk">Bulk &amp; Mixed</button>
+      </div>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+    <p class="no-results" id="noResults" hidden>No products match your search — try another word, or ask us directly on WhatsApp.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <p class="eyebrow center">Texture library</p>
+    <h2 class="center">A closer look at our hair</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter">
+  <div class="container newsletter-inner">
+    <div>
+      <h2>Get new stock &amp; rate updates</h2>
+      <p>One short email a month — new lengths in stock, seasonal pricing, no spam.</p>
+    </div>
+    <form id="newsletterForm" class="newsletter-form">
+      <input type="email" id="newsletterEmail" placeholder="you@example.com" required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+    <p class="form-msg" id="newsletterMsg"></p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Visit, call, or send an enquiry</h2>
+      <ul class="info-list">
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.1-7-11a7 7 0 1114 0c0 4.9-7 11-7 11z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Dhigawara Rajgarh Road, Alwar, Rajasthan</span>
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8 9.9a16 16 0 006 6l1.4-1.4a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.8 2.2z" stroke="currentColor" stroke-width="2"/></svg>
+          <span><a href="tel:+919257292979">9257292979</a> &nbsp;/&nbsp; <a href="tel:+916376048337">6376048337</a></span>
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" opacity=".15"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-1.02.08-1.65-.1-.38-.11-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.08-1.44-1.08-2.74 0-1.3.68-1.94.92-2.2.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.59.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.14.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.27-.12.53.16.26.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.16 1.34.26.13.41.11.56-.07.16-.18.66-.77.84-1.03.18-.26.35-.22.59-.13.24.09 1.53.72 1.79.85.26.13.44.2.5.31.07.11.07.65-.15 1.27z"/></svg>
+          <span>WhatsApp available on both numbers, 10am – 8pm</span>
+        </li>
+      </ul>
+
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="cName" placeholder="Your name" required>
+        <input type="tel" id="cPhone" placeholder="Phone / WhatsApp number" required>
+        <textarea id="cMessage" placeholder="Tell us what you're looking for (type, length, quantity)..." rows="4" required></textarea>
+        <button type="submit" class="btn btn-whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-1.02.08-1.65-.1-.38-.11-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.08-1.44-1.08-2.74 0-1.3.68-1.94.92-2.2.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.59.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.14.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.27-.12.53.16.26.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.16 1.34.26.13.41.11.56-.07.16-.18.66-.77.84-1.03.18-.26.35-.22.59-.13.24.09 1.53.72 1.79.85.26.13.44.2.5.31.07.11.07.65-.15 1.27z"/></svg>
+          Send via WhatsApp
+        </button>
+      </form>
+    </div>
+
+    <div class="contact-map">
+      <iframe
+        title="Universal Hair Enterprises location map"
+        src="https://www.google.com/maps?q=Dhigawara+Rajgarh+Road,+Alwar,+Rajasthan&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand footer-brand">
+        <svg viewBox="0 0 100 100" width="34" height="34"><rect width="100" height="100" rx="20" fill="#EDE0C8"/><path d="M30 20 Q35 50 25 80 M50 18 Q58 50 45 82 M70 20 Q62 50 75 80" stroke="#1B140F" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+        <span>Universal Hair Enterprises</span>
+      </div>
+      <p>Raw human hair, sorted &amp; exported from Alwar, Rajasthan.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <a href="#products">Mixed Human Hair</a>
+      <a href="#products">Curly &amp; Straight Hair</a>
+      <a href="#products">Hair Extensions</a>
+      <a href="#products">Bulk Human Hair</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Dhigawara Rajgarh Road, Alwar</p>
+      <p>9257292979 / 6376048337</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Universal Hair Enterprises. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+<a href="https://wa.me/919257292979?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20your%20hair%20products." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with us on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.37 5.07L2 22l5.09-1.34A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-1.02.08-1.65-.1-.38-.11-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.08-1.44-1.08-2.74 0-1.3.68-1.94.92-2.2.24-.26.52-.32.7-.32h.5c.16 0 .38-.06.59.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.14.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.27-.12.53.16.26.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.16 1.34.26.13.41.11.56-.07.16-.18.66-.77.84-1.03.18-.26.35-.22.59-.13.24.09 1.53.72 1.79.85.26.13.44.2.5.31.07.11.07.65-.15 1.27z"/></svg>
+</a>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
